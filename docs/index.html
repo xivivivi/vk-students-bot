@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Учебный бот ВКонтакте</title>
+<style>
+body{font-family:system-ui,sans-serif;color:#172a42;background:#f4f7fb;margin:0;line-height:1.6} main{max-width:850px;margin:4rem auto;padding:0 1.5rem} h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1} h2{margin-top:2rem} .tag{color:#255bb6;font-weight:600} code{background:#e4edf9;padding:.15rem .35rem;border-radius:4px} .card{background:white;border:1px solid #dce5f0;border-radius:12px;padding:1.3rem;margin:1rem 0} footer{margin-top:3rem;color:#53657b}
+</style>
+</head>
+<body><main>
+<p class="tag">Учебный проект · Node.js и VK API</p>
+<h1>Бот для бесед ВКонтакте</h1>
+<p>Бот отвечает на команды, запускает текстовую игру и помогает модерировать групповую беседу.</p>
+<section class="card"><h2>Команды беседы</h2><p><code>/пинг</code> измеряет время обработки, <code>/ктоя</code> показывает имя, <code>/монетка</code> выбирает орла или решку, <code>/рандом</code> выбирает участника. <code>/удалить N</code> удаляет последние ответы бота.</p></section>
+<section class="card"><h2>Модерация</h2><p><code>/rules</code>, <code>/stats</code>, <code>/warn</code>, <code>/warnings</code>, <code>/mute</code>, <code>/unmute</code>, <code>/mod</code> и <code>/unmod</code>. Бот учитывает роли, предупреждения и муты, приветствует новых участников и обнаруживает флуд.</p></section>
+<section class="card"><h2>Устройство проекта</h2><p>Node.js 22+, node-vk-bot-api и SQLite через Sequelize. Инструкция по установке, настройке VK и запуску находится в файле README.txt репозитория. Бот работает на сервере или компьютере с Node.js.</p></section>
+<footer>Учебный проект · исходный код доступен в репозитории GitHub</footer>
+</main></body></html>

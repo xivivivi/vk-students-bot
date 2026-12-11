@@ -1,0 +1,1 @@
+{"name":"vk-avtootvetchik","version":"1.0.0","private":true,"engines":{"node":">=22"},"scripts":{"start":"node app.js","test":"node --test"},"dependencies":{"dotenv":"^16.4.5","node-vk-bot-api":"^3.5.0","sequelize":"^6.37.8","sqlite3":"^6.0.1"},"overrides":{"axios":"1.22.0"}}
